@@ -5,7 +5,7 @@ monta a mensagem "Now Playing" da música para colar no guia.
 
 ## Como abrir
 
-1. Baixe o arquivo **`Capinha.exe`**.
+1. Baixe o arquivo **`Capinha_Setup.exe`**.
 2. Coloque ele numa pasta só dele (por exemplo, `Documentos\Capinha`) e abra com
    dois cliques. Não precisa instalar nada.
 3. Na primeira vez, o Windows pode mostrar **"O Windows protegeu o computador"**. Isso
